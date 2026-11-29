@@ -30,7 +30,7 @@ votes and the scene 20 pinned ideas (type an idea, press Enter).
 
 ## Videos: where to put each one
 
-All five videos are set in **`src/content/videos.ts`**. Each one has a `src` line, like this:
+All four videos are set in **`src/content/videos.ts`**. Each one has a `src` line, like this:
 
 ```ts
 v1: v(1, "Cold open", "30 seconds",
@@ -41,7 +41,7 @@ For each video, choose **one** of these:
 
 **Option A: an mp4 file (best, works without internet)**
 
-1. Name the files `v1.mp4`, `v2.mp4`, `v3.mp4`, `v4.mp4`, `v5.mp4`.
+1. Name the files `v1.mp4`, `v2.mp4`, `v3.mp4`, `v5.mp4` (there is no video 4).
 2. Drop them into the folder **`public/videos`**.
 3. Leave the `src` lines as they are (`"/videos/v1.mp4"` and so on).
 4. Captions: put a WebVTT file with the same name next to it, for example `public/videos/v1.vtt`.
@@ -73,7 +73,6 @@ fails to load.
 | V1 Cold open | 1 | `v1` | `public/videos/v1.mp4` |
 | V2 Innovators' montage | 4 | `v2` | `public/videos/v2.mp4` |
 | V3 Meet the Intern | 9 | `v3` | `public/videos/v3.mp4` |
-| V4 The rearview mirror | 17 | `v4` | `public/videos/v4.mp4` |
 | V5 Closing film | 29 | `v5` | `public/videos/v5.mp4` |
 
 ## The logo (scene 30)

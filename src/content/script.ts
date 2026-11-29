@@ -354,19 +354,7 @@ export const script = {
       "The company scrapped it. Ask: did the AI mean to be unfair? Who should have caught it?",
     ],
   },
-  lineAdvise: {
-    title: "The line: humans decide",
-    line: "AI can advise. *Humans decide*, and humans answer for it.",
-    care: "Worried about your future? Talk to a teacher, a parent or a counsellor you trust.",
-    helpline: "Tele MANAS helpline: 14416. Free, any time.",
-    notes: ["Read the line. Pause.", "Point to the note gently. Nobody has to work out their future alone."],
-  },
-
   // ---------- Act 5 ----------
-  rearviewMirror: {
-    title: "The rearview mirror",
-    notes: ["Play V4."],
-  },
   finishPattern: {
     title: "Finish the pattern",
     headline: "Finish the *pattern*",

@@ -106,7 +106,7 @@ export const scene: Scene = {
 - `src/scenes/index.ts` picks up every `actN/[0-9]*.tsx` file automatically and sorts by storyboard
   number. Helper files in an act folder (like `act2/WaveLayout.tsx`) must not start with a digit.
 - In dev, the console warns if a scene's `notes.length` is not `builds + 1`, or if two ids clash.
-- Video scenes (1, 4, 9, 17, 29) use `makeVideoScene()` (sets `video: true`) with an entry from
+- Video scenes (1, 4, 9, 29) use `makeVideoScene()` (sets `video: true`) with an entry from
   `src/content/videos.ts`. Each entry's `src` is a local path (`"/videos/v1.mp4"`: `<video>`, poster,
   captions from `/videos/v1.vtt`, key V) or any Google Drive share link (turned into
   `https://drive.google.com/file/d/ID/preview` in a 16:9 iframe). Empty, offline or failed shows
