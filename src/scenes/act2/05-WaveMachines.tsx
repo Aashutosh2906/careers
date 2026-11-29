@@ -9,7 +9,7 @@ function WaveMachines({ build }: SceneProps) {
 }
 
 export const scene: Scene = {
-  id: "04-wave-machines",
+  id: "05-wave-machines",
   act: 2,
   title: t.title,
   minutes: 1.5,

@@ -71,7 +71,7 @@ fails to load.
 | Video | Scene | src line in `src/content/videos.ts` | File for Option A |
 | --- | --- | --- | --- |
 | V1 Cold open | 1 | `v1` | `public/videos/v1.mp4` |
-| V2 Innovators' montage | 5 | `v2` | `public/videos/v2.mp4` |
+| V2 Innovators' montage | 4 | `v2` | `public/videos/v2.mp4` |
 | V3 Meet the Intern | 9 | `v3` | `public/videos/v3.mp4` |
 | V4 The rearview mirror | 17 | `v4` | `public/videos/v4.mp4` |
 | V5 Closing film | 29 | `v5` | `public/videos/v5.mp4` |
