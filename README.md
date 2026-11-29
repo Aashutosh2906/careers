@@ -76,6 +76,12 @@ fails to load.
 | V4 The rearview mirror | 17 | `v4` | `public/videos/v4.mp4` |
 | V5 Closing film | 29 | `v5` | `public/videos/v5.mp4` |
 
+## The logo (scene 30)
+
+Put the ThinkHumanly logo in the folder **`public/brand`**, named **`logo.svg`** (best) or **`logo.png`**.
+Use a light or white version with a transparent background, since the stage is dark slate. It shows
+120 pixels tall on the thank-you screen. Until the file is there, the screen simply shows no logo.
+
 ## Put it online at thinkhumanly.app/careers (GitHub Pages)
 
 The site is already set up for the address `/careers/` (see `vite.config.ts`), and

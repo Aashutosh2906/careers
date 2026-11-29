@@ -1,5 +1,5 @@
 import { Card } from "../../components/Card";
-import { GraphicBox } from "../../components/GraphicBox";
+import { ClockSheet } from "../../components/ClockSheet";
 import { SceneFrame } from "../../components/SceneFrame";
 import { SourceLine } from "../../components/SourceLine";
 import { spreadsheet } from "../../content/research";
@@ -24,13 +24,7 @@ function Spreadsheet({ build }: SceneProps) {
           </Card>
         </Build>
       </div>
-      {build < 2 && (
-        <GraphicBox
-          name="Clock spinning through 8 hours, then the Run spreadsheet button"
-          note={`The presenter clicks "${t.button}" for the reveal.`}
-          style={{ flex: 1 }}
-        />
-      )}
+      {build < 2 && <ClockSheet run={build >= 1} />}
       <Build at={2} build={build}>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 56 }}>
           <Card tone="ghost" label={t.fewer.label} style={{ opacity: 0.6 }}>

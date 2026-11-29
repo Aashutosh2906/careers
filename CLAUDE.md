@@ -126,7 +126,7 @@ export const scene: Scene = {
 ## Shared components (`src/components`)
 
 `SceneFrame` (kicker, headline, content area), `Card` (tones: ai, human, point, warn, paper, ghost),
-`List`, `GraphicBox` (labelled placeholder for a graphic still to come), `SourceLine`, `Statement`
+`List`, `SourceLine`, `Statement`
 (full-screen "line to say"), `Rich`, `VideoScene`. Reuse these before writing new layout code.
 
 Signature graphics (paper-cut SVG: flat layered shapes, token colours via `fill="var(--...)"`,
@@ -142,6 +142,11 @@ soft shadows from `PaperShadow` in `svg.tsx`):
 - Scene 28 is a still, photo-ready promise wall: the sentence plus sample promises from `script.ts`.
 - `MirrorFrame` (scene 21), `Thali` (`fills`, `dim`, `flash`; scenes 23, 24), `ProfessionGrid` (scene 25),
   `CVSort` (scene 15).
+- `ClockSheet` (scene 7: clock sweeps 9 am to 5 pm once, then the sheet fills in on `run`) and
+  `LoopCircle` (scene 11: four stops light teal, a marigold ring travels to the newest).
+  To rotate an SVG group round a centre, give it an invisible full-size circle (see both files):
+  motion uses the group's own box as the origin.
+- Scene 30 logo: `public/brand/logo.svg` or `logo.png`. If neither exists, nothing shows.
 - Scene 22 chart: `act6/DemandChart.tsx` (diverging bars, chilli = jobs reduced, teal = new demand,
   marigold = the 5M for new entrants). Numbers are `laborDemand` in `research.ts`, words in `script.research`.
   It handles reduced motion itself (bars fade in instead of growing).

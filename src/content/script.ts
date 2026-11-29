@@ -207,6 +207,17 @@ export const script = {
     before: { label: "A clerk adds up the accounts by hand", value: "8 hours" },
     after: { label: "A spreadsheet does the same sums", value: "3 seconds" },
     button: "Run spreadsheet",
+    clockLabel: "9 am to 5 pm, adding by hand",
+    sheetLabel: "Every sum, done at once",
+    /** A kirana shop's accounts, drawn in the mini spreadsheet. */
+    sheet: [
+      ["Item", "Qty", "Price", "Total"],
+      ["Rice", "12", "40", "480"],
+      ["Dal", "8", "90", "720"],
+      ["Oil", "3", "150", "450"],
+      ["Tea", "5", "60", "300"],
+      ["", "", "Sum", "1950"],
+    ],
     fewer: { label: "Clerk", text: "Fewer jobs adding up numbers" },
     more: { label: "Accountant", text: "More jobs explaining what the numbers mean" },
     notes: [
