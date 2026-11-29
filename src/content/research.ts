@@ -11,13 +11,6 @@ export interface ResearchItem {
   verified: boolean;
 }
 
-/** Scene 7: the spreadsheet story. */
-export const spreadsheet: ResearchItem = {
-  label: "When spreadsheets arrived, jobs adding up numbers by hand shrank. Jobs explaining what the numbers mean grew.",
-  source: "McKinsey Global Institute, Jobs lost, jobs gained (2017)",
-  verified: false,
-};
-
 /** Scene 15: the hiring tool. */
 export const hiringTool: ResearchItem = {
   label: "A hiring tool that learned from past CVs pushed women's CVs down the list. The company stopped using it.",

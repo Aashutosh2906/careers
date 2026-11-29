@@ -224,7 +224,6 @@ export const script = {
       "Meet a clerk. A whole working day, adding numbers by hand.",
       "Click Run spreadsheet. Eight hours become three seconds.",
       "Did the work disappear? No. The adding-up job shrank. The thinking job grew.",
-      "Read the source line. This really happened.",
     ],
   },
   waveAI: {

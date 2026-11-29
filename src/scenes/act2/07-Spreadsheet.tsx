@@ -1,8 +1,6 @@
 import { Card } from "../../components/Card";
 import { ClockSheet } from "../../components/ClockSheet";
 import { SceneFrame } from "../../components/SceneFrame";
-import { SourceLine } from "../../components/SourceLine";
-import { spreadsheet } from "../../content/research";
 import { actKicker, script } from "../../content/script";
 import { Build } from "../../stage/Build";
 import type { Scene, SceneProps } from "../../stage/types";
@@ -35,9 +33,6 @@ function Spreadsheet({ build }: SceneProps) {
           </Card>
         </div>
       </Build>
-      <Build at={3} build={build}>
-        <SourceLine item={spreadsheet} />
-      </Build>
     </SceneFrame>
   );
 }
@@ -47,7 +42,7 @@ export const scene: Scene = {
   act: 2,
   title: t.title,
   minutes: 1.5,
-  builds: 3,
+  builds: 2,
   timer: null,
   notes: t.notes,
   Component: Spreadsheet,
