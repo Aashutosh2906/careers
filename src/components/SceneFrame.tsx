@@ -8,10 +8,12 @@ interface SceneFrameProps {
   children?: ReactNode;
   /** Style for the content area under the headline. */
   bodyStyle?: CSSProperties;
+  /** Use the smaller headline size (96px) for long two-line headlines. */
+  smallTitle?: boolean;
 }
 
 /** The standard scene layout: small kicker, big headline, content area filling the rest. */
-export function SceneFrame({ kicker, title, children, bodyStyle }: SceneFrameProps) {
+export function SceneFrame({ kicker, title, children, bodyStyle, smallTitle = false }: SceneFrameProps) {
   return (
     <div style={{ position: "absolute", inset: 0, padding: "80px 140px 88px", display: "flex", flexDirection: "column", gap: 48 }}>
       {(kicker || title) && (
@@ -22,7 +24,7 @@ export function SceneFrame({ kicker, title, children, bodyStyle }: SceneFramePro
             </p>
           )}
           {title && (
-            <h1 style={{ fontSize: "var(--size-headline)" }}>
+            <h1 style={{ fontSize: smallTitle ? "var(--size-headline-sm)" : "var(--size-headline)" }}>
               <Rich text={title} />
             </h1>
           )}

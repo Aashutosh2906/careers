@@ -141,7 +141,10 @@ soft shadows from `PaperShadow` in `svg.tsx`):
 - Scene 20 pinned ideas live in `src/stage/pins.ts` (at most 4, 80 characters each, sessionStorage).
 - Scene 28 is a still, photo-ready promise wall: the sentence plus sample promises from `script.ts`.
 - `MirrorFrame` (scene 21), `Thali` (`fills`, `dim`, `flash`; scenes 23, 24), `ProfessionGrid` (scene 25),
-  `CVSort` (scene 15), `JobSplit` (scene 22).
+  `CVSort` (scene 15).
+- Scene 22 chart: `act6/DemandChart.tsx` (diverging bars, chilli = jobs reduced, teal = new demand,
+  marigold = the 5M for new entrants). Numbers are `laborDemand` in `research.ts`, words in `script.research`.
+  It handles reduced motion itself (bars fade in instead of growing).
 - SVG text follows the same type rules: canvases are sized so 1 unit is about 1 stage pixel, and labels
   are 32 units or more. Lettering that is part of a drawing (the INTERN badge) is exempt.
 - The Intern's idle bob is the one intended loop outside the pre-show. Its wave plays three times and stops.

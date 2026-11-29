@@ -26,11 +26,32 @@ export const hiringTool: ResearchItem = {
 };
 
 /**
- * Scene 22: the three counters. The blueprint gives the numbers but not what each one measures
- * or where it comes from. Fill in label and source before the first school.
+ * Scene 22: US labour demand, 2025 to 2035, in millions of full-time equivalent jobs.
+ * Checked on 29 Nov 2026 against the report's "At a glance" page, which carries Exhibit 7:
+ * about 36M reduced, 41M created; 25M net out within the same occupations; 11M must move across
+ * occupations; 16M openings filled from outside, including about 5M new labour market entrants;
+ * more than 70% of workers need some reinvention because new tasks may take over 15% of their time.
  */
-export const counters: ResearchItem[] = [
-  { value: "11M", label: "What this number measures goes here", source: null, verified: false },
-  { value: "70%+", label: "What this number measures goes here", source: null, verified: false },
-  { value: "11x", label: "What this number measures goes here", source: null, verified: false },
-];
+export const laborDemand = {
+  reduced: 36,
+  created: 41,
+  /** Lost demand absorbed by growth inside the same occupations (both sides of the chart). */
+  sameOccupation: 25,
+  /** Workers who need to move to a different occupation. */
+  switchOccupation: 11,
+  /** New openings filled from outside the occupation (created minus sameOccupation). */
+  fromOutside: 16,
+  /** Part of fromOutside that goes to new entrants to the workforce. */
+  newEntrants: 5,
+  /** Share of workers who may need some reinvention, in percent ("more than"). */
+  reinventShare: 70,
+  /** New tasks may take more than this share of their time, in percent. */
+  newTaskShare: 15,
+};
+
+export const laborDemandSource: ResearchItem = {
+  label: "Change in US labour demand, 2025 to 2035",
+  source:
+    "McKinsey Global Institute, Workforce in motion: Skills and pathways to future jobs in the United States, Sept 2026 (Exhibit 7 and At a glance). US figures, full-time equivalent workers.",
+  verified: true,
+};

@@ -5,6 +5,8 @@
 // Wrap a key word in *stars* to show it in marigold (the point). One marigold idea per scene.
 // notes[i] is what the presenter says or does at build i, so notes.length = builds + 1.
 
+import { laborDemand as d } from "./research";
+
 export const show = {
   title: "Careers in AI with a Human Touch",
   brand: "ThinkHumanly",
@@ -408,24 +410,31 @@ export const script = {
   // ---------- Act 6 ----------
   research: {
     title: "What the research says",
-    headline: "What the *research* says",
-    jobCard: "A job is a bundle of tasks",
-    tasks: [
-      { text: "Draft letters", ai: true },
-      { text: "Meet customers", ai: false },
-      { text: "Sort files", ai: true },
-      { text: "Make decisions", ai: false },
-      { text: "Check sums", ai: true },
-      { text: "Explain the plan", ai: false },
-    ],
-    final: "Early evidence, not a prediction.",
+    headline: "AI will remove some work. It will also create more.",
+    reducedLabel: "jobs reduced by automation",
+    createdLabel: "jobs of new demand",
+    sameLabel: `${d.sameOccupation}M: same kind of job, but the job changes`,
+    sameCaption: "Most losses are offset by growth within the same occupations.",
+    switchLabel: `${d.switchOccupation}M switch to a new occupation`,
+    /** Two lines on the chart. */
+    entrantsLabel: [`${d.newEntrants}M for new entrants:`, "students like you"],
+    chartLabel: "Change in US labour demand, 2025 to 2035, full-time jobs (millions)",
+    timeline: {
+      lost: "Jobs lost",
+      created: "New jobs created",
+      gap: "The gap: automation can move faster than new demand.",
+    },
+    reinvent: {
+      label: "of workers may need to reinvent part of their job",
+      detail: `New tasks could take up more than ${d.newTaskShare}% of their time.`,
+      keyLine: "The question isn't ‘Will my job disappear?’ It's ‘Will I be ready when my job changes?’",
+    },
     notes: [
-      "A job is not one thing. It is a bundle of tasks.",
-      "Some tasks slide to the intern. Some stay with people.",
-      "First number.",
-      "Second number.",
-      "Third number.",
-      "Be honest: this is early evidence, not a prediction.",
+      `These are US numbers. AI could reduce demand by about ${d.reduced} million jobs in ten years, but growth adds about ${d.created} million.`,
+      `Most of the loss, ${d.sameOccupation} million, is balanced inside the same occupations. The job title stays, but the work inside it changes.`,
+      `${d.switchOccupation} million people may need to move to a different occupation. And ${d.newEntrants} million new openings go to new entrants, which includes students like you.`,
+      "The catch is timing. Jobs can disappear before the new ones arrive, which is why preparing early matters.",
+      `The big point: more than ${d.reinventShare}% of workers may need to reinvent part of their job. So the real skill is being ready to change.`,
     ],
   },
   thali: {
