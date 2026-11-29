@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Placeholder poster for V3. Replace with a frame from the real video (same name, or update src/content/videos.ts). -->
+  <rect width="1920" height="1080" fill="#111821"/>
+  <circle cx="1020" cy="430" r="150" fill="#FFB703"/>
+  <path d="M0 720 Q 320 560 640 690 T 1280 660 T 1920 640 V1080 H0Z" fill="#2743C4" opacity="0.85"/>
+  <path d="M0 820 Q 400 700 820 800 T 1920 760 V1080 H0Z" fill="#0F7B6C"/>
+  <path d="M0 930 Q 520 860 1040 920 T 1920 900 V1080 H0Z" fill="#FAF6EC"/>
+  <path d="M0 1010 Q 600 960 1200 1000 T 1920 990 V1080 H0Z" fill="#1B2430"/>
+</svg>

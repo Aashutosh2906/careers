@@ -1,0 +1,35 @@
+/* Design tokens from BLUEPRINT.md section 3. Use these, never raw hex values, in components.
+   Blue is always AI. Teal is always human. Marigold is always the point. */
+:root {
+  /* Colour */
+  --stage-slate: #1b2430; /* main background of every scene */
+  --deep-slate: #111821; /* video frames, blackout, vignettes */
+  --marigold: #ffb703; /* key words, the line to say, progress, highlights */
+  --cream: #faf6ec; /* cards and paper-cut shapes; default text on slate */
+  --teal: #0f7b6c; /* human skills, the "keep it human" side */
+  --ultramarine: #2743c4; /* AI and the Intern, the "AI does this" side */
+  --chilli: #e23a2e; /* warnings, bias, the missing ingredient */
+  --muted: #9fb0c6; /* sources and captions */
+
+  /* Paper-cut shadow for cards and shapes */
+  --paper-shadow: 0 10px 0 rgba(0, 0, 0, 0.18), 0 24px 48px rgba(0, 0, 0, 0.35);
+
+  /* Type families */
+  --font-display: "Bricolage Grotesque", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "Inter", "Noto Sans Devanagari", system-ui, sans-serif;
+
+  /* Type scale, in stage pixels (1920x1080 canvas) */
+  --size-number: 220px; /* big numbers: 180 to 240 */
+  --size-headline: 112px; /* scene headline: 96 to 128 */
+  --size-headline-sm: 96px;
+  --size-body-lg: 44px; /* body and labels: 36 to 44 */
+  --size-body: 40px;
+  --size-body-min: 32px; /* the floor. Nothing on stage except sources goes below this */
+  --size-caption: 24px; /* sources and captions only */
+
+  /* Motion timings */
+  --dur-scene: 500ms; /* scene change: cross-fade with slight upward drift */
+  --dur-build: 350ms; /* builds within a scene: ease-out */
+  --dur-count: 1200ms; /* numbers count up from zero */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
